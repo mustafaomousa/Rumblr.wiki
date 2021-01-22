@@ -1,5 +1,12 @@
 # Minimum Viable Product Feature List
 
+## Assuming a logged out user:
+## 1. Feed Page
+* Allows users to view a blurred background over the newest available car posts.
+* Allows users to toggle between login and signup
+
+
+## Assuming a logged in user:
 ## 1. Feed Page
 * Allows users to browse through the newest available car posts. 
 * Allows users to filter through the newest available car posts via a filter bar.
