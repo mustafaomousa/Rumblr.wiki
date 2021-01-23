@@ -18,6 +18,29 @@
 ***
 
 
+
+## Make
+
+| Column Name    | Data Type    | Details          |
+|----------------|--------------|------------------|
+| id             | integer      | pk, not null     |
+| name           | varchar(30)  | unique, not null |
+
+
+***
+
+
+## Model
+
+| Column Name    | Data Type    | Details          |
+|----------------|--------------|------------------|
+| id             | integer      | pk, not null     |
+| name           | varchar(30)  |  not null        |
+| makeId         | integer      | fk, not null     |
+
+***
+
+
 ## Like Post join
 
 | Column Name | Data Type   | Details          |
