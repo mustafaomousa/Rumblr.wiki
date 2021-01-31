@@ -18,7 +18,7 @@
 
 ## 3. Post
 * Allows users to 'like' a post including their own.
-* Allows users to 'reblog' a post except their own.
+* Allows users to 'reblog' a post including their own.
 * Allows users to create a car post.
 * Allows users to edit post name, tags, and content.
 * Allows the owner of a 'Stack' to create a new 'Card' within the stack.
