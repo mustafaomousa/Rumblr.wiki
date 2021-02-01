@@ -7,7 +7,7 @@
 
 
 ## Assuming a logged in user:
-## 1. Feed Page
+## 1. Discover Page
 * Allows users to browse through the newest available car posts. 
 * Allows users to filter through the newest available car posts via a filter bar.
 
