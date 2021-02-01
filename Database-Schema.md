@@ -84,3 +84,13 @@
 | tagId       | integer     | fk, not null     |
 | postId      | integer     | fk, not null     |
 
+
+***
+
+## Like
+
+| Column Name | Data Type   | Details          |
+|-------------|-------------|------------------|
+| id          | integer     | pk, not null     |
+| userId      | integer     | fk, not null     |
+| postId      | integer     | fk, not null     |
